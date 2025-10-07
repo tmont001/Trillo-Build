@@ -1,0 +1,25 @@
+{
+  "name": "trillo",
+  "version": "1.0.0",
+  "description": "trillo app",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm-run-all --parallel serve watch",
+    "serve": "live-server",
+    "watch": "sass sass/main.scss css/style.css --watch --no-source-map",
+    "build": "sass sass/main.scss css/style.css --style=compressed && postcss css/style.css -o css/style.css"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11",
+    "last 2 versions"
+  ],
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "live-server": "^1.2.2",
+    "npm-run-all": "^4.1.5",
+    "postcss": "^8.4.47",
+    "postcss-cli": "^10.1.0",
+    "sass": "^1.77.6"
+  }
+}
